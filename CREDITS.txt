@@ -1,0 +1,21 @@
+Fonts used in graphics:
+- Pacifico by Vernon Adams, Jacques Le Bailly, Botjo Nikoltchev, Ani Petrova (SIL Open Font License 1.1)
+- Joti One by Eduardo Tunni (SIL Open Font License 1.1)
+
+https://fonts.google.com/
+https://openfontlicense.org/
+https://openfontlicense.org/open-font-license-official-text/
+
+Background Noise Sound Effect by Aleksandar Nikolic from Pixabay
+
+https://pixabay.com/sound-effects/industrial-machine-loop-250786/
+https://pixabay.com/service/license-summary/
+
+Installer created with Inno Setup by Jordan Russell and Martijn Laan
+
+https://jrsoftware.org/isinfo.php
+https://jrsoftware.org/files/is/license.txt
+
+Icon created with: https://redketchup.io/icon-converter
+
+(Some older assets with an unclear licensing status have been replaced with AI-generated alternatives.)
